@@ -1761,5 +1761,15 @@
     "status": "failed",
     "id": "1e3ba1cc-8522-4801-9c9c-eefd53293591",
     "normalizedUrl": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html"
+  },
+  {
+    "url": "https://ai-data-base.com/archives/157249",
+    "title": "AIを使うと人付き合いは減るのか、増えるのか。ChatGPTを2週間やめる実験と、Copilot導入後の社内記録から",
+    "score": 35.44,
+    "selectedAt": "2026-11-30T13:45:19.344Z",
+    "slot": "evening",
+    "status": "failed",
+    "id": "052ba108-8055-45bd-a821-4647e9f8db0f",
+    "normalizedUrl": "https://ai-data-base.com/archives/157249"
   }
 ]
