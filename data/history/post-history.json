@@ -1751,5 +1751,15 @@
     "status": "failed",
     "id": "2b1109a7-2b75-461f-a5cb-9af5eb8b1c58",
     "normalizedUrl": "https://ai-data-base.com/archives/148621"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+    "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+    "score": 46.1,
+    "selectedAt": "2026-11-30T03:39:07.710Z",
+    "slot": "noon",
+    "status": "failed",
+    "id": "1e3ba1cc-8522-4801-9c9c-eefd53293591",
+    "normalizedUrl": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html"
   }
 ]
