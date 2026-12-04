@@ -1781,5 +1781,15 @@
     "status": "failed",
     "id": "f497d831-35dc-4e2f-a085-e677030e454a",
     "normalizedUrl": "https://ai-data-base.com/archives/157272"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+    "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+    "score": 46.84,
+    "selectedAt": "2026-12-04T04:20:51.186Z",
+    "slot": "noon",
+    "status": "failed",
+    "id": "05828782-e8e4-4efd-9147-f24e03353c01",
+    "normalizedUrl": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723"
   }
 ]
