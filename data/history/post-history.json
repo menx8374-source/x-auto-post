@@ -1801,5 +1801,15 @@
     "status": "failed",
     "id": "e95fcbf7-8c93-44eb-a639-762ace7ca0ee",
     "normalizedUrl": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747"
+  },
+  {
+    "url": "https://ai-data-base.com/archives/157437",
+    "title": "🔒 LLMは自分で対戦するより「対戦AI」を作るほうが強い？20日間の開発をLLMにさせた研究者にインタビュー",
+    "score": 1.71,
+    "selectedAt": "2026-12-05T12:00:28.788Z",
+    "slot": "evening",
+    "status": "failed",
+    "id": "2b1e1e30-7a98-4785-bfc6-6071df3238ee",
+    "normalizedUrl": "https://ai-data-base.com/archives/157437"
   }
 ]
