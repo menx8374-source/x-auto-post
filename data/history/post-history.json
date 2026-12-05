@@ -1791,5 +1791,15 @@
     "status": "failed",
     "id": "05828782-e8e4-4efd-9147-f24e03353c01",
     "normalizedUrl": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+    "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+    "score": 24.31,
+    "selectedAt": "2026-12-05T03:46:13.857Z",
+    "slot": "noon",
+    "status": "failed",
+    "id": "e95fcbf7-8c93-44eb-a639-762ace7ca0ee",
+    "normalizedUrl": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747"
   }
 ]
