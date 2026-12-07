@@ -1831,5 +1831,15 @@
     "status": "failed",
     "id": "41457610-689d-483a-b227-74b0062c0082",
     "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/07/2000003717"
+  },
+  {
+    "url": "https://ai-data-base.com/archives/158043",
+    "title": "🔒 「AI Slop」と言われにくい”AIによる”UIデザインの作り方",
+    "score": 28.39,
+    "selectedAt": "2026-12-07T13:31:42.929Z",
+    "slot": "evening",
+    "status": "failed",
+    "id": "625346d4-481a-4044-9b1c-47236605295b",
+    "normalizedUrl": "https://ai-data-base.com/archives/158043"
   }
 ]
