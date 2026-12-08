@@ -1841,5 +1841,15 @@
     "status": "failed",
     "id": "625346d4-481a-4044-9b1c-47236605295b",
     "normalizedUrl": "https://ai-data-base.com/archives/158043"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+    "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴　「Grokがペイウォールを回避して記事を出力」",
+    "score": 44.6,
+    "selectedAt": "2026-12-08T14:29:44.715Z",
+    "slot": "evening",
+    "status": "failed",
+    "id": "d0c1a392-e0ee-4243-815c-f22aaaa2d10c",
+    "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/08/2000003846"
   }
 ]
