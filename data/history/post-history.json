@@ -1851,5 +1851,15 @@
     "status": "failed",
     "id": "d0c1a392-e0ee-4243-815c-f22aaaa2d10c",
     "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/08/2000003846"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+    "title": "Anthropic、「Claude」での暗号解読を禁止",
+    "score": 44.55,
+    "selectedAt": "2026-12-08T23:28:24.217Z",
+    "slot": "morning",
+    "status": "failed",
+    "id": "d7b6452d-e8a9-4dfe-a287-f85c97f7658f",
+    "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/09/2000003849"
   }
 ]
