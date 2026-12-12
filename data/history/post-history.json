@@ -1871,5 +1871,15 @@
     "status": "failed",
     "id": "817f46a0-0e34-45a0-bc81-60866451b481",
     "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/11/2000003953"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "score": 25.71,
+    "selectedAt": "2026-12-12T05:45:45.858Z",
+    "slot": "noon",
+    "status": "failed",
+    "id": "2ea7d779-7d0e-41be-9d3b-96bfd2c1c7c2",
+    "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/12/2000003979"
   }
 ]
