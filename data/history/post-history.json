@@ -1901,5 +1901,15 @@
     "status": "failed",
     "id": "2cf7baf5-8b0c-4bac-8f1e-d7cb5abbd9a6",
     "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/14/2000003950"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+    "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+    "score": 46.57,
+    "selectedAt": "2026-12-15T23:11:42.789Z",
+    "slot": "morning",
+    "status": "failed",
+    "id": "0bc2cb30-fb73-49b3-ac3d-70906b6fc34b",
+    "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000004062"
   }
 ]
