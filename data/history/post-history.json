@@ -1911,5 +1911,15 @@
     "status": "failed",
     "id": "0bc2cb30-fb73-49b3-ac3d-70906b6fc34b",
     "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000004062"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+    "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+    "score": 37.15,
+    "selectedAt": "2026-12-16T05:52:29.703Z",
+    "slot": "noon",
+    "status": "failed",
+    "id": "3de5ae8b-353b-4236-9dcd-58710548f2cb",
+    "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/16/2000004074"
   }
 ]
