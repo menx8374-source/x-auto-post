@@ -1931,5 +1931,15 @@
     "status": "failed",
     "id": "5ea5b9c9-7822-47a7-bcfe-e2164766f037",
     "normalizedUrl": "https://ai-data-base.com/archives/163584"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+    "score": 38.8,
+    "selectedAt": "2026-12-20T01:19:29.932Z",
+    "slot": "morning",
+    "status": "failed",
+    "id": "60b5fb29-a63a-4744-ba18-627c771bb79e",
+    "normalizedUrl": "https://www.itmedia.co.jp/news/article/2612/20/2000004210"
   }
 ]
